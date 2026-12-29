@@ -3,7 +3,7 @@ import axios from 'axios'
 // En dev : proxy Vite vers localhost:8001
 // En prod : appels directs vers le sous-domaine API
 const baseURL = import.meta.env.PROD
-  ? 'https://api-service-public-ed-sdi.ujam54.com/api'
+  ? 'https://api-service-public-ed-sdi.epac-uac-optica-chapter.bj/api'
   : '/api'
 
 const api = axios.create({

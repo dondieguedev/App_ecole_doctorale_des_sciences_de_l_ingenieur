@@ -2,7 +2,7 @@
 set -euo pipefail
 
 APP_DIR="/home/ubuntu/projets/ED_SDI/App"
-DOMAIN="ed-sdi.ujam54.com"
+DOMAIN="ed-sdi.epac-uac-optica-chapter.bj"
 WEB_ROOT="/var/www/ed-sdi"
 
 cd "$APP_DIR"
